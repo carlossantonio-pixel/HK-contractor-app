@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HK Home Solution - Estimate</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>HK Home Solution LLC</h1>
+<h3>Construction Estimate</h3>
+</div>
+
+<div class="estimate-info">
+<label>Estimate #</label>
+<input id="estimateNumber">
+
+<label>Date</label>
+<input id="date" type="date">
+</div>
+
+<div class="section">
+<h2>Client</h2>
+<input id="clientName" placeholder="Client Name">
+<input id="clientPhone" placeholder="Client Phone">
+<input id="projectAddress" placeholder="Project Address">
+<input id="projectType" placeholder="Project Type">
+</div>
+
+<h2>Work Items</h2>
+
+<table id="table">
+<thead>
+<tr>
+<th>Service</th>
+<th>Qty</th>
+<th>Unit Price</th>
+<th>Hours</th>
+<th>Hourly Rate</th>
+<th>Total</th>
+<th>X</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+<button onclick="addRow()">Add Work Item</button>
+
+<div class="totals">
+
+<h3>Subtotal: $<span id="subtotal">0</span></h3>
+
+<label>Adjustment (%)</label>
+<input id="percent" type="number" value="0">
+
+<h3>Adjustment: $<span id="adjustment">0</span></h3>
+
+<h2>Final Total: $<span id="finalTotal">0</span></h2>
+
+</div>
+
+<div class="buttons">
+<button onclick="saveEstimate()">Save Estimate</button>
+<button onclick="loadEstimates()">Load Saved</button>
+<button onclick="window.print()">Generate PDF</button>
+</div>
+
+<div id="savedList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
